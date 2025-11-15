@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Dashboard | FoodieHub</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="admin.css" />
+</head>
+<body>
+  <div class="sidebar">
+    <h2 class="logo">🍔 FoodieHub</h2>
+    <ul class="nav">
+      <li class="active"><a href="#">Dashboard</a></li>
+      <li><a href="#">Orders</a></li>
+      <li><a href="#">Menu Items</a></li>
+      <li><a href="#">Customers</a></li>
+      <li><a href="#">Reports</a></li>
+      <li><a href="#">Settings</a></li>
+      <li class="logout"><a href="#">Logout</a></li>
+    </ul>
+  </div>
+
+  <div class="main-content">
+    <header>
+      <h1>Admin Dashboard</h1>
+      <div class="user-info">
+        <img src="https://i.pravatar.cc/40" alt="Admin" class="user-img" />
+        <span>Admin</span>
+      </div>
+    </header>
+
+    <section class="cards">
+      <div class="card">
+        <h3>Total Orders</h3>
+        <p>1,245</p>
+      </div>
+      <div class="card">
+        <h3>Active Users</h3>
+        <p>876</p>
+      </div>
+      <div class="card">
+        <h3>Revenue</h3>
+        <p>$12,480</p>
+      </div>
+      <div class="card">
+        <h3>Pending Orders</h3>
+        <p>32</p>
+      </div>
+    </section>
+
+    <section class="table-section">
+      <h2>Recent Orders</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Order ID</th>
+            <th>Customer</th>
+            <th>Item</th>
+            <th>Status</th>
+            <th>Amount</th>
+            <th>Date</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>#1001</td>
+            <td>John Doe</td>
+            <td>Veggie Pizza</td>
+            <td><span class="status delivered">Delivered</span></td>
+            <td>$12.99</td>
+            <td>Oct 25, 2025</td>
+          </tr>
+          <tr>
+            <td>#1002</td>
+            <td>Sarah Lee</td>
+            <td>Cheese Burger</td>
+            <td><span class="status pending">Pending</span></td>
+            <td>$9.99</td>
+            <td>Oct 25, 2025</td>
+          </tr>
+          <tr>
+            <td>#1003</td>
+            <td>Michael Smith</td>
+            <td>Chicken Wrap</td>
+            <td><span class="status cancelled">Cancelled</span></td>
+            <td>$8.49</td>
+            <td>Oct 24, 2025</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </div>
+
+  <script src="admin.js"></script>
+</body>
+</html>

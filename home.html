@@ -1,0 +1,265 @@
+  <!DOCTYPE html>
+<html>
+<head>
+    <title>Bhakti’s Taste - Online Food Ordering System</title>
+    <style>
+        body {
+            background-color: #fffaf0; /* Light beige background */
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin: 0;
+            color: #000000; /* Black text */
+        }
+        header {
+            background-color: #5d4037; /* Brown header */
+            color: white; /* White text */
+            padding: 20px;
+            font-size: 24px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-size: 18px;
+        }
+        nav a:hover {
+            text-decoration: underline;
+}
+
+nav {
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  align-items: center;
+  padding: 15px 25px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+nav a {
+  color: #333 !important;
+  font-weight: 600;
+  font-size: 18px;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: #ff6a00 !important;
+}
+
+        <section class="hero"> {
+            padding: 40px;
+        }
+        button {
+            background-color: #5d4037; /* Brown button */
+            color: white; /* White text */
+            border: none;
+            padding: 10px 20px;
+            font-size: 18px;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #4e342e; /* Darker brown hover */
+        }
+        footer {
+            background-color: #5d4037; /* Brown footer */
+            color: white;
+            padding: 10px;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        /* --- Improved Hero Section --- */
+.hero {
+  padding: 80px 20px;
+  background: url('https://i.imgur.com/zaJkGQK.jpg') center/cover no-repeat;
+  border-radius: 10px;
+  margin: 20px;
+  color: #3a2418;
+}
+
+.hero h1 {
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 25px;
+}
+
+.hero button {
+  font-size: 18px;
+  padding: 12px 28px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.hero button:hover {
+  background-color: #3a2418;
+  transform: scale(1.05);
+}
+
+    </style>
+<!-- add to your index.html (place inside <body> where you want the icon) -->
+<style>
+  /* small inline CSS so it's easy to paste */
+  .admin-link {
+    position: fixed;
+    top: 18px;
+    right: 18px;
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0,0,0,0.6);
+    color: #fff;
+    border-radius: 8px;
+    text-decoration: none;
+    z-index: 1000;
+    transition: transform .12s, background .12s;
+  }
+  .admin-link:hover { transform: translateY(-3px); background: rgba(0,0,0,0.75); }
+  .admin-link svg { width: 22px; height: 22px; }
+</style>
+
+<!-- clicking this goes to admin.html -->
+<a href="/admin.html" class="admin-link" title="Admin (password required)">
+  <!-- simple lock icon (SVG) -->
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="3" y="11" width="18" height="10" rx="2" ry="2"></rect>
+    <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+  </svg>
+</a>
+
+</head>
+<body>
+    <header>
+        🍽️ Bhakti’s-Taste!!
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <section>
+        <h1> **Welcome to Bhakti’s Taste**</h1>
+        <p>Order delicious food from your favorite restaurants — fast and easy!</p>
+        <button onclick="window.location.href='order.html'">Order Now</button>
+
+        <div class="--Our Patners--">
+            <h2>Our Partners</h2>
+            <img src="zomato-logo.png" style="width: 40px; height: auto;">
+
+            <img src="balaji-logo.png" style="width: 40px; height: auto;">
+
+        </div>
+    </section>
+
+
+
+    <footer>
+        © 2025 Bhakti’s Taste | All Rights Reserved
+    </footer>
+<!-- Admin Lock & Password Box -->
+<div class="admin-lock" id="lock-btn" title="Admin Login">🔒</div>
+
+<div class="pw-slide" id="pw-box">
+  <h3>Enter Admin Password</h3>
+  <input type="password" id="pw-input" placeholder="Password">
+  <br>
+  <button id="pw-submit">Enter</button>
+  <div class="error" id="pw-error"></div>
+</div>
+
+<style>
+/* Lock button */
+.admin-lock {
+  position: fixed;
+  top: 18px;
+  right: 18px;
+  width: 44px; height: 44px;
+  background: #333;
+  color: #fff;
+  border-radius: 8px;
+  display: flex; align-items: center; justify-content: center;
+  cursor: pointer;
+  z-index: 1000;
+}
+.admin-lock:hover { background: #555; }
+
+/* Slide password box */
+.pw-slide {
+  position: fixed;
+  top: -300px; /* completely off-screen initially */
+  right: 50%;
+  transform: translateX(50%);
+  background: #fff;
+  padding: 20px 30px;
+  border-radius: 8px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+  transition: top 0.4s ease;
+  width: 300px;
+  text-align: center;
+  z-index: 999; /* make sure it stays above other content */
+  display: block;
+}
+.pw-slide input {
+  width: 100%; padding: 10px; margin-bottom: 10px;
+  border-radius: 6px; border: 1px solid #ccc;
+}
+.pw-slide button {
+  padding: 10px 15px;
+  border:none; background:#333; color:#fff; border-radius:6px;
+  cursor:pointer;
+}
+.pw-slide .error { color:red; margin-top:6px; font-size:0.9rem; min-height:18px; }
+</style>
+
+<script>
+const lockBtn = document.getElementById('lock-btn');
+const pwBox = document.getElementById('pw-box');
+const pwInput = document.getElementById('pw-input');
+const pwSubmit = document.getElementById('pw-submit');
+const pwError = document.getElementById('pw-error');
+
+const PASSWORD = "admin123"; // change this to your password
+
+// Keep track if box is visible
+let isVisible = false;
+
+// Show/hide slide box
+lockBtn.addEventListener('click', () => {
+  if(!isVisible){
+    pwBox.style.top = "100px"; // slide down
+    pwInput.focus();
+    isVisible = true;
+  } else {
+    pwBox.style.top = "-300px"; // slide back up if clicked again
+    isVisible = false;
+  }
+});
+
+// Validate password
+function checkPassword() {
+  if(pwInput.value === PASSWORD){
+    window.location.href = "admin.html"; // redirect to admin page
+  } else {
+    pwError.textContent = "Incorrect password!";
+  }
+}
+
+pwSubmit.addEventListener('click', checkPassword);
+pwInput.addEventListener('keydown', (e) => {
+  if(e.key === "Enter") checkPassword();
+});
+</script>
+
+</body>
+</html>
